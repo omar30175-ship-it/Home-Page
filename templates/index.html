@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}NOVA | الرئيسية{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <span class="eyebrow">وكالة إبداع رقمي</span>
+        <h1>نحوّل الأفكار إلى<br><em>تجارب استثنائية.</em></h1>
+        <p>نصمم ونبني منتجات رقمية تجمع بين الإبداع والجودة، ونساعد علامتك التجارية على النمو بثقة.</p>
+        <div class="hero-actions">
+            <a class="button button-primary" href="{{ url_for('services') }}">استكشف خدماتنا <span>←</span></a>
+            <a class="button button-outline" href="{{ url_for('about') }}">تعرف علينا</a>
+        </div>
+    </div>
+    <div class="hero-visual" aria-label="مجموعة أعمالنا الإبداعية">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="visual-card card-main">
+            <span>أعمال مختارة</span>
+            <strong>مشاريع تصنع<br>الفرق</strong>
+        </div>
+        <div class="visual-card card-stat">
+            <strong>+120</strong>
+            <span>مشروع ناجح</span>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <div><span class="eyebrow">ماذا نقدم؟</span><h2>خدمات مصممة للنمو</h2></div>
+        <a href="{{ url_for('services') }}">عرض جميع الخدمات <span>←</span></a>
+    </div>
+    <div class="cards-grid">
+        <article class="feature-card"><span class="card-number">01</span><h3>تصميم الهوية</h3><p>نبني هوية بصرية متكاملة تعكس شخصية علامتك وتميّزها.</p></article>
+        <article class="feature-card"><span class="card-number">02</span><h3>تطوير المواقع</h3><p>مواقع سريعة وعصرية بتجربة سهلة على جميع الأجهزة والشاشات.</p></article>
+        <article class="feature-card"><span class="card-number">03</span><h3>تجربة المستخدم</h3><p>واجهات مدروسة تحول الزوار إلى مستخدمين راضين ومخلصين.</p></article>
+    </div>
+</section>
+{% endblock %}

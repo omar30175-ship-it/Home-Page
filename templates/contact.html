@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}NOVA | تواصل معنا{% endblock %}
+{% block content %}
+<section class="contact-page section">
+    <div class="contact-copy">
+        <span class="eyebrow">تواصل معنا</span>
+        <h1>لنتحدث عن<br><em>مشروعك القادم</em></h1>
+        <p>أخبرنا بفكرتك وسنساعدك في تحويلها إلى تجربة رقمية مميزة.</p>
+    </div>
+    <form class="contact-form" action="#" method="post">
+        <label>الاسم<input type="text" name="name" placeholder="اسمك" required></label>
+        <label>البريد الإلكتروني<input type="email" name="email" placeholder="name@example.com" required></label>
+        <label>رسالتك<textarea name="message" rows="5" placeholder="اكتب تفاصيل مشروعك..." required></textarea></label>
+        <button class="button button-primary" type="submit">إرسال الرسالة <span>←</span></button>
+    </form>
+</section>
+{% endblock %}
